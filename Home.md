@@ -1,9 +1,10 @@
 Under Construction:  
-Items and Inventory - 30% completed as of 9/17/2017
+Items and Inventory - 20% completed as of 9/17/2017
 
-Planned:  
+Planned (in no particular order):  
 NPCs  
-Combat
+Combat  
+In-Game Help
 
 Completed:  
 Character Creation - 9/16/2017  
