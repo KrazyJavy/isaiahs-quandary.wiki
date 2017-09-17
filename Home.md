@@ -6,5 +6,5 @@ NPCs
 Combat
 
 Completed:  
-Character Creation - 9/16/2017
+Character Creation - 9/16/2017  
 Movement - 8/23/2017
